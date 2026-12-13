@@ -1,0 +1,13 @@
+goAt Audio - CUSTOMER INSIGHTS REPORT
+
+CUSTOMER SEGMENT ANALYSIS
+ segment  total_customers  average_age  average_spending  average_orders  average_order_value  average_quantity
+       0             1875        53.55          24008.81            2.34              5462.71              4.66
+       1             1059        39.94          26256.25            0.79              1625.86              0.97
+       2             1245        41.72          25011.10            5.02              5418.70             10.46
+       3             1821        28.76          24728.19            2.49              5503.09              5.00
+
+SPENDING DISTRIBUTION
+spending_group  customer_count  average_spending
+  Low Spending            3111          13116.17
+ High Spending            2889          37447.68
