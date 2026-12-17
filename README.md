@@ -2,11 +2,15 @@
 
 An end-to-end data analytics platform built to understand customer behaviour, purchasing patterns, product performance, customer reviews, and support trends for a fictional consumer electronics brand.
 
-\<p align="center">   \<a href="[https://goat-audio-analytics-dashboard.vercel.app/](https://goat-audio-analytics-dashboard.vercel.app/)">     \*\*Live Dashboard\*\*   \</a> \</p>
+<p align="center">
+  <a href="https://goat-audio-analytics-dashboard.vercel.app/">
+    <strong>🚀 Open Live Dashboard</strong>
+  </a>
+</p>
 
 ## Dashboard Preview
 
-![goAt Audio Executive Dashboard](docs/screenshots/executive-overview.png)
+![goAt Audio Executive Dashboard](docs/Screenshorts/Executive-overview.png)
 ## Project Overview
 
 **goAt Audio** is a fictional consumer electronics brand created for this Data Science and Machine Learning project.
